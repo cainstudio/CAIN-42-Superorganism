@@ -122,25 +122,34 @@ Every number above is mapped to its sealed bundle and verification result in [`C
 
 **Infrastructure**: [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits) (OMEGA seal index + reviewer kits) · [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) · [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space)
 
-## Audit every claim yourself in under 60 seconds
+## Audit every claim yourself in 60 seconds
 
 ```bash
 git clone https://github.com/cainstudio/CAIN-42-Superorganism && cd CAIN-42-Superorganism
 pip install cryptography
-./audit_cain42.sh            # clones the two complete archives and runs the quick audit
-./audit_cain42.sh --full     # re-runs every bundle's own verifier (~1.5 h of CPU; parallel)
+./audit_cain42.sh                          # 60-second audit of all 698 sealed bundles
+CAIN_AUDIT_SEED=my-own-seed ./audit_cain42.sh   # YOU pick which slow verifiers get re-run
+./audit_cain42.sh --full                   # re-run every verifier (~16 min on 8 cores)
 ```
 
-**Measured on an 8-core host, 2026-12-03 (`VERIFICATION.md`):**
+In 60 seconds the audit does four things:
+1. **Integrity.** It re-hashes every file in all 698 sealed bundles against its signed manifest.
+2. **Binding.** It checks every bundle's Merkle root against its OMEGA seal.
+3. **Re-computation.** It re-runs every bundle verifier that takes under 3 seconds, each in a clean temporary copy. These verifiers recompute each study's numbers from its raw rows.
+4. **Unpredictable sampling.** With the remaining time it re-runs a random sample of the slower verifiers, chosen by **your** seed. We can't know in advance which ones you'll check; anyone can replay your exact sample with the same seed.
 
-| | Quick audit | Full audit |
+The run ends with one line: `RESULT: no unexplained failure in 698 sealed bundles` (exit code 0), or the name of each unexpected failure.
+
+**Measured on an 8-core host, 2026-12-03:**
+
+| | 60-second audit | Full audit (`--full`) |
 |---|---|---|
-| Sealed bundles checked | **698** | **698** |
+| Sealed bundles | **698** | **698** |
 | Files re-hashed against signed manifests | **9,548** | 9,548 |
-| Merkle roots matching their OMEGA seal | **645** (the other 53 were re-issued after sealing; each is listed) | 645 |
-| Bundle verifiers re-executed from clean copies | **572** (all under 3 s) | **all** that ship one |
-| Wall time | **39 s** | ~16 min on 8 cores; three verifiers need 2–10 min each and pass |
-| Result | **693 pass, 5 fail, each with a published explanation** | **692 pass, 6 fail, each with a published explanation** |
+| Merkle roots matching their OMEGA seal | **645** (the other 53 were re-issued after sealing and are listed) | 645 |
+| Bundle verifiers re-executed from clean copies | **~600** (every fast one + a seeded random sample of slow ones) | **every one** |
+| Wall time (clone excluded) | **49 s** | ~16 min, plus 3 verifiers needing 2–10 min that pass |
+| Result | **693 pass, 5 fail, 0 unexplained** | **692 pass, 6 fail, 0 unexplained** |
 
 The five quick-mode failures, stated in the run output itself:
 - two reviewer kits, which are not standalone studies;
