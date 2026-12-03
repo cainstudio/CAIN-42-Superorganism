@@ -81,27 +81,76 @@ The research line asks whether many agents that share one governed memory can ru
 | **Decidability of our own docket** | 80.0% of 50 matched RSI contrasts were underpowered (median MDE 16.4 points). That's why **no MDE, no seal** is now a rule (RSD-1) | OMEGA-995 |
 | **Audit of our own safety gate** | Mutation testing found the KEYSTONE fix-safety gate certified pathlib file deletes. It was fixed: 67/67 mutants killed (SIA-20M) | OMEGA-1261 |
 
+Every number above is mapped to its sealed bundle and verification result in [`CLAIMS.md`](CLAIMS.md); the full verification run is in [`VERIFICATION.md`](VERIFICATION.md).
+
 **Negatives are published like positives.** Collective advantage at equal total experience: parity, not a lift (E425-L). Second-order RSI plateaus (IOP-2, ORG-1, META-1). Cross-lineage transfer failed (XLT-1). The real-data transfer of a constructed gain failed (SIA-11R). Recursive compounding was not supported (KSR-34). The frontier docket (FRD-1) says plainly that no capability gain has been measured since CSP-2.
 
 ## Repositories
 
-| Repo | Contents |
-|---|---|
-| [`cain-42-rsi-evidence`](https://github.com/cainstudio/cain-42-rsi-evidence) | 439 sealed RSI / organism / research bundles |
-| [`cain-42-trust-fabric-evidence`](https://github.com/cainstudio/cain-42-trust-fabric-evidence) | 259 sealed bundles: PBFT anchoring, OMEGA seals, governed memory, revocation, receipts, quorum laws |
-| [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits) | OMEGA seal index + verifier, clean-copy reviewer kits, external-review attestation schema |
-| [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) | Static snapshot of cainstudio.online, mcpgate.online and clawx.click |
-| [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space) | The public Hugging Face Space |
+**Products and fabric** (signed evidence + offline verifiers)
 
-## Verify it yourself (5 minutes)
+| Repo | What it proves |
+|---|---|
+| [`cain-42-keystone`](https://github.com/cainstudio/cain-42-keystone) | A fix is `VERIFIED_FIX` only when an independent test fails before and passes after; record PBFT-notarized (cain-mr-02 seq 1526491, 3/4). Hidden-test repair 0.90 vs 0.25 (KSR-1) |
+| [`cain-42-proofloop`](https://github.com/cainstudio/cain-42-proofloop) | Detect → fix → guard → prove → sign → anchor. Blind eval on 17 real-repo findings: 8 real bugs, precision 0.529, recall 1.0 |
+| [`cain-42-falsework`](https://github.com/cainstudio/cain-42-falsework) | The deterministic fabrication detector; precision on 240 real files, 0/9 → repaired to 1.0 |
+| [`cain-42-mcpgate`](https://github.com/cainstudio/cain-42-mcpgate) | Default-deny tool-call gate: 5 authorized calls ran, 12 attacks blocked with signed denials on a live 4-region PBFT cluster |
+| [`cain-42-omega-seal`](https://github.com/cainstudio/cain-42-omega-seal) | Numbered single-use decision receipts; 20/20 live seals verify, forged YES rejected |
+| [`cain-42-agentic-75`](https://github.com/cainstudio/cain-42-agentic-75) | 75 governed agentic-AI products, selftest 75/75 |
+| [`cain-42-real-workloads`](https://github.com/cainstudio/cain-42-real-workloads) | 8,000 real requests through single-use permits; 4 agents + one memory 0/48 → 48/48 on real code |
+| [`cain-42-pbft-cluster`](https://github.com/cainstudio/cain-42-pbft-cluster) | The Byzantine fabric itself: 29/29 checks over 264 quorum certificates (re-run), an equivocating primary caught and contained, a 72-hour soak with 386 injected faults and 0 divergences, and the failed soaks and safety incidents, disclosed |
+| [`cain-42-governed-organism`](https://github.com/cainstudio/cain-42-governed-organism) | An organism whose every action carries a signed receipt: 9,240 receipts, 120/120 parity, 0 effects after KILL; verified transfer in 4/5 pathways |
+| [`cain-42-vagi-agents`](https://github.com/cainstudio/cain-42-vagi-agents) | 12 governed industry decision desks; 35/35 signed decisions verify offline (re-run) |
+| [`cain-42-proof-carrying-agency`](https://github.com/cainstudio/cain-42-proof-carrying-agency) | Signed GovernanceProofEnvelopes that also say what was NOT controlled |
+| [`cain-42-formal-assurance`](https://github.com/cainstudio/cain-42-formal-assurance) | Invariants, conformance, governance proofs |
+| [`cain-42-swarm-workforce`](https://github.com/cainstudio/cain-42-swarm-workforce) | Governed swarm and workforce fabric |
+| [`cain-42-nullius-verifiers`](https://github.com/cainstudio/cain-42-nullius-verifiers) | Standalone verifiers: take nobody's word |
+
+**AGI–RSI evidence** (themed; every bundle OMEGA-sealed)
+
+| Repo | Line |
+|---|---|
+| [`cain-42-ksr-governed-memory-rsi`](https://github.com/cainstudio/cain-42-ksr-governed-memory-rsi) | RSI over one governed memory across missions (KSR) |
+| [`cain-42-superorganism-quorum-laws`](https://github.com/cainstudio/cain-42-superorganism-quorum-laws) | Quorum n > 2m, independence at every layer, colony laws |
+| [`cain-42-sia-discovery-science`](https://github.com/cainstudio/cain-42-sia-discovery-science) | How a colony discovers real improvements (SIA, DG7, CTD, CSP, RSD) |
+| [`cain-42-inheritance-organisms`](https://github.com/cainstudio/cain-42-inheritance-organisms) | Inheritance, meta-research, lineage organisms |
+| [`cain-42-governed-shared-memory`](https://github.com/cainstudio/cain-42-governed-shared-memory) | One governed shared memory |
+| [`cain-42-omega-seal-and-pbft-anchoring`](https://github.com/cainstudio/cain-42-omega-seal-and-pbft-anchoring) | Seals, PBFT anchoring, revocation lifts, assurance |
+| [`cain-42-early-rsi-e129-e300`](https://github.com/cainstudio/cain-42-early-rsi-e129-e300) | The early RSI programme |
+| [`cain-42-frontier-research-lines`](https://github.com/cainstudio/cain-42-frontier-research-lines) | Transfer, real benchmarks, Level-E, lineage exchange |
+| [`cain-42-rsi-evidence`](https://github.com/cainstudio/cain-42-rsi-evidence) · [`cain-42-trust-fabric-evidence`](https://github.com/cainstudio/cain-42-trust-fabric-evidence) | Complete archives: all 698 sealed bundles |
+
+**Infrastructure**: [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits) (OMEGA seal index + reviewer kits) · [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) · [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space)
+
+## Audit every claim yourself in under 60 seconds
 
 ```bash
-git clone https://github.com/cainstudio/cain-42-trust-fabric-evidence
-cd cain-42-trust-fabric-evidence/bundles/<bundle>
-python3 -I verify_*_offline.py .      # stdlib (+ cryptography); imports no CAIN code
+git clone https://github.com/cainstudio/CAIN-42-Superorganism && cd CAIN-42-Superorganism
+pip install cryptography
+./audit_cain42.sh            # clones the two complete archives and runs the quick audit
+./audit_cain42.sh --full     # re-runs every bundle's own verifier (~1.5 h of CPU; parallel)
 ```
 
-Every bundle has a signed manifest, per-file SHA-256 hashes and a Merkle root. The root is bound to its OMEGA seal in [`cain-42-verifier-kits/omega-publication-seals`](https://github.com/cainstudio/cain-42-verifier-kits). Tamper suites in the bundles show that re-signed semantic edits are rejected. External reviewers are invited: see the [review call](https://cainstudio.online/review-rsi.html).
+**Measured on an 8-core host, 2026-12-03 (`VERIFICATION.md`):**
+
+| | Quick audit | Full audit |
+|---|---|---|
+| Sealed bundles checked | **698** | **698** |
+| Files re-hashed against signed manifests | **9,548** | 9,548 |
+| Merkle roots matching their OMEGA seal | **645** (the other 53 were re-issued after sealing; each is listed) | 645 |
+| Bundle verifiers re-executed from clean copies | **572** (all under 3 s) | **all** that ship one |
+| Wall time | **39 s** | ~16 min on 8 cores; three verifiers need 2–10 min each and pass |
+| Result | **693 pass, 5 fail, each with a published explanation** | **692 pass, 6 fail, each with a published explanation** |
+
+The five quick-mode failures, stated in the run output itself:
+- two reviewer kits, which are not standalone studies;
+- one study that was withdrawn before publication (E295-CVS);
+- one bundle whose verifier needs two source diffs we withhold (E165);
+- one bundle with a verifier-output file regenerated after sealing (GTX; its verifier still passes 36/36).
+
+The full audit adds one more: FRJ, which had two files added after sealing (31/32). We publish these instead of hiding them. A sealed record that silently changed would be worse than one that visibly fails.
+
+Every bundle also ships its own standalone verifier (`python3 -I verify_*_offline.py .`). The seals are in [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits), and external reviewers are invited through the [review call](https://cainstudio.online/review-rsi.html).
 
 ## What is public, and what is not
 
