@@ -137,6 +137,8 @@ Eight production services on the cluster's San Jose node. We ran a disposable co
 | [cain-42-flowgate](https://github.com/cainstudio/cain-42-flowgate) | Agent pipeline dependency graphs | 40/40; all 20 cycles and 10 dangling deps caught |
 | [cain-42-trustledger](https://github.com/cainstudio/cain-42-trustledger) | Per-agent trust score + gate | 235/235 updates, 16/16 gate decisions |
 | [cain-42-citegate](https://github.com/cainstudio/cain-42-citegate) | RAG answer hygiene | 6/6; **limit shown: a well-formed answer that contradicts its source passes** |
+| [cain-42-aether33-memory](https://github.com/cainstudio/cain-42-aether33-memory) | Shared memory for agents: injections quarantined, memory never grants authority | **15/15 live checks from outside — rerun them yourself in 5 s**; signed tenant export verifies, a tampered one is rejected |
+| [cain-42-probegate](https://github.com/cainstudio/cain-42-probegate) | Prompt-injection red-team for MCP servers | 34/34 scans of internal addresses, cloud metadata and other URL schemes (and scans without consent) refused, incl. `0x7f000001` and `127.1` |
 
 ## Audit every claim yourself in 60 seconds
 
