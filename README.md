@@ -181,6 +181,18 @@ The full audit adds one more: FRJ, which had two files added after sealing (31/3
 
 Every bundle also ships its own standalone verifier (`python3 -I verify_*_offline.py .`). The seals are in [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits), and external reviewers are invited through the [review call](https://cainstudio.online/review-rsi.html).
 
+## Superorganism evidence (255 sealed bundles)
+
+The scoped claim is published with its falsifiers, not only its wins:
+
+- **[SUPERORGANISM.md](https://github.com/cainstudio/cain-42-superorganism-quorum-laws/blob/main/SUPERORGANISM.md)** — the seven conditions (C1–C7), the falsifier for each, and the negatives kept beside them (E155, E366, E368-A, E371-A, E372-U, E379-M, E389).
+- **[255 sealed superorganism / quorum bundles](https://github.com/cainstudio/cain-42-superorganism-quorum-laws)** — quorum laws, Byzantine collectives, independence at every layer, governed memory, and the KSR line.
+- **[The full RSI atlas — 688 sealed bundles](https://github.com/cainstudio/cain-42-rsi-evidence)** — every OMEGA-ALLOWED RSI bundle, positives and negatives alike.
+- **[Claim dossiers](https://github.com/cainstudio/cain-42-claim-governed-memory)** — each headline claim with its supporting and contradicting bundles.
+- **[Reviewer questions](https://github.com/cainstudio/cain-42-rsi-reviewer-questions)** — 24 questions we would ask someone else, answered from the record.
+
+**Scope:** superorganism capability is *not* supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error at matched label cost. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL. External attestations: 0.
+
 ## What is public, and what is not
 
 **Public:** signed evidence, recorded outputs, preregistrations, seals, Merkle roots, standalone verifiers and the websites.
