@@ -122,6 +122,22 @@ Every number above is mapped to its sealed bundle and verification result in [`C
 
 **Infrastructure**: [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits) (OMEGA seal index + reviewer kits) · [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) · [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space)
 
+
+## Gates running live on the San Jose node — tested 2026-12-04
+
+Eight production services on the cluster's San Jose node. We ran a disposable copy of each production image and sent it inputs whose right answers we computed independently. Every response is recorded, and one stdlib script re-scores all eight.
+
+| Repo | What it gates | Measured |
+|---|---|---|
+| [cain-42-leakguard](https://github.com/cainstudio/cain-42-leakguard) | Secrets/PII pasted into AI tools | 27/27 planted secrets caught, 0 echoed; **5/18 clean texts falsely flagged** (card rule lacks Luhn) |
+| [cain-42-driftguard](https://github.com/cainstudio/cain-42-driftguard) | MCP tool rug-pulls and shadowing | 8/8, incl. a one-letter rename; hash independently reproduced 8/8 |
+| [cain-42-quorum-seal](https://github.com/cainstudio/cain-42-quorum-seal) | Signed multi-party decisions | 30/30 tallies; signed audit log re-verified, 0 failures |
+| [cain-42-fairgate](https://github.com/cainstudio/cain-42-fairgate) | Hiring-AI bias (EEOC four-fifths) | 30/30 audits exact |
+| [cain-42-liftgate](https://github.com/cainstudio/cain-42-liftgate) | A/B tests of AI features | 44/44; refuses 4/4 underpowered tests |
+| [cain-42-flowgate](https://github.com/cainstudio/cain-42-flowgate) | Agent pipeline dependency graphs | 40/40; all 20 cycles and 10 dangling deps caught |
+| [cain-42-trustledger](https://github.com/cainstudio/cain-42-trustledger) | Per-agent trust score + gate | 235/235 updates, 16/16 gate decisions |
+| [cain-42-citegate](https://github.com/cainstudio/cain-42-citegate) | RAG answer hygiene | 6/6; **limit shown: a well-formed answer that contradicts its source passes** |
+
 ## Audit every claim yourself in 60 seconds
 
 ```bash
