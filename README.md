@@ -142,6 +142,19 @@ Eight production services on the cluster's San Jose node. We ran a disposable co
 | [cain-42-aether33-memory](https://github.com/cainstudio/cain-42-aether33-memory) | Shared memory for agents: injections quarantined, memory never grants authority | **15/15 live checks from outside — rerun them yourself in 5 s**; signed tenant export verifies, a tampered one is rejected |
 | [cain-42-probegate](https://github.com/cainstudio/cain-42-probegate) | Prompt-injection red-team for MCP servers | 34/34 scans of internal addresses, cloud metadata and other URL schemes (and scans without consent) refused, incl. `0x7f000001` and `127.1` |
 
+## Check the live system yourself — 2026-12-04
+
+These hit the **production** services from the outside. No account, no key, standard library plus `cryptography`.
+
+| Repo | What you can check | What we measured |
+|---|---|---|
+| [cain-42-live-gate-attack-kit](https://github.com/cainstudio/cain-42-live-gate-attack-kit) | Send 20 attack/control scenarios to the live gate; verify every signed OMEGA SEAL offline | **20/20** decisions as stated, **20/20** seals verify offline; a NO edited to YES is rejected; NO seal and replayed YES seal both refused |
+| [cain-42-pbft-live-proof-chain](https://github.com/cainstudio/cain-42-pbft-live-proof-chain) | Walk every signed PBFT proof since 2026-09-26; query both live clusters | **3,186 proofs, chain valid**; 2,716 OPERATIONAL, **470 NOT_OPERATIONAL kept in the record**; both clusters 4/4 HEALTHY |
+| [cain-42-rekor-anchored-evidence](https://github.com/cainstudio/cain-42-rekor-anchored-evidence) | Check daily anchors directly against Sigstore's public Rekor log | **33/33** anchors found, history unchanged: `ANCHORED_AND_CONSISTENT` |
+| [cain-42-mcp-scanner-live-eval](https://github.com/cainstudio/cain-42-mcp-scanner-live-eval) | Live MCP tool-poisoning scanner on 26 labelled tool definitions | **10/14** malicious caught, **0/12** benign flagged; **4 misses published** |
+| [cain-42-falsework-live-eval](https://github.com/cainstudio/cain-42-falsework-live-eval) | Live FALSEWORK on 26 labelled code samples | **9/13** fake checks caught, **0/13** honest flagged; **4 misses published** |
+| [cain-42-agentic-75-live-sweep](https://github.com/cainstudio/cain-42-agentic-75-live-sweep) | All 75 live Agentic-75 engines, each on a pass case and a refusal case | **259/259** verdicts match the published cases; 75/75 engines tested both ways |
+
 ## Audit every claim yourself in 60 seconds
 
 ```bash
