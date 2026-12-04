@@ -12,6 +12,8 @@
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
 
+> **What the RSI evidence measures — and only this:** governed, verified reuse of experience can improve bounded search and coordination on constructed problems. It is not general intelligence, not open-ended self-improvement, and not yet shown on outside workloads.
+
 *FIRME AI CORPORATION — Vincent Noriega (founder) and his two co-founders*
 
 </div>
