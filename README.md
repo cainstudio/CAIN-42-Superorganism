@@ -1,3 +1,31 @@
+<!-- CAIN42-PAPERS-LIBRARY:BEGIN -->
+## Research Papers, Architecture Whitepapers & IP Roadmap (2026-12-07)
+
+> **Mandatory Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REVIEW: NOT YET OBTAINED.**
+> Superorganism capability is **not supported by E155** (sealed, preregistered); **E356** supports only governed collective correctness under Byzantine error. All patent families referenced are **DRAFT / UNFILED** (not patent pending, not patented). Proprietary engine source remains confidential trade secrets of **FIRME AI CORPORATION**.
+
+**For AGI Scientists, RSI Engineers & Independent Auditors — 12 Publications Ready to Study:**
+- **Interactive Library (Web):** https://cainstudio.online/papers.html · https://clawx.click/papers.html
+- **Flagship Technical Paper v2.0.0:** [`CAIN42-AGI-RSI-SUPERORGANISM-PAPER-2026-12-07.md`](./CAIN42-AGI-RSI-SUPERORGANISM-PAPER-2026-12-07.md) · https://cainstudio.online/paper.html · [Hugging Face Space](https://huggingface.co/spaces/vicentenoriega/CAIN-42)
+- **GitHub Discussion #1 (Evidence & Multi-Family Patent Roadmap):** https://github.com/cainstudio/CAIN-42-Superorganism/discussions/1
+- **IP & Patent Strategy (Non-Enabling · UNFILED):** https://cainstudio.online/ip-roadmap.html
+
+| ID | Type | Title & Real Sealed Scope | File |
+|---|---|---|---|
+| **PAPER-01** | Research Paper | CAIN-42 AGI–RSI Superorganism Architecture v2.0.0 (KSR-8→KSR-92, E155, E356, E464) | [`papers/PAPER-01-CAIN42-AGI-RSI-SUPERORGANISM-2026-12-07.md`](./papers/PAPER-01-CAIN42-AGI-RSI-SUPERORGANISM-2026-12-07.md) |
+| **PAPER-02** | Research Paper | KSR-92 (`OMEGA-000002065`): 0 Shared Operators, Polynomial Class Reuse (`0.153`), Informative Nulls (`+0.0091`) | [`papers/PAPER-02-KSR92-SHARED-MECHANISM-AUDIT.md`](./papers/PAPER-02-KSR92-SHARED-MECHANISM-AUDIT.md) |
+| **PAPER-03** | Research Paper | KSR-81R & KSR-84R (`OMEGA-000002034`): Multi-Arm Invention & Deterministic Replay (`15/16` Arms) | [`papers/PAPER-03-KSR81R-KSR84R-AUTONOMOUS-INVENTION.md`](./papers/PAPER-03-KSR81R-KSR84R-AUTONOMOUS-INVENTION.md) |
+| **PAPER-04** | Research Paper | KSR-84→KSR-90: From Unrepairable Failures (`0/116`) to Latent-Factor Synthesis (incl. KSR-83 Denial) | [`papers/PAPER-04-KSR84-KSR90-FAILURE-TO-SYNTHESIS.md`](./papers/PAPER-04-KSR84-KSR90-FAILURE-TO-SYNTHESIS.md) |
+| **PAPER-05** | Research Paper | E356 & E155: Governed Collective Correctness Under Byzantine Error vs. E155 Negative | [`papers/PAPER-05-E356-E155-BYZANTINE-COLLECTIVE-CORRECTNESS.md`](./papers/PAPER-05-E356-E155-BYZANTINE-COLLECTIVE-CORRECTNESS.md) |
+| **PAPER-06** | Research Paper | E464 Promotion Gate (`1,200/1,200` Ended Effects Refused) & Truth Maintenance Under Retraction | [`papers/PAPER-06-E464-PROMOTION-GATE-TRUTH-MAINTENANCE.md`](./papers/PAPER-06-E464-PROMOTION-GATE-TRUTH-MAINTENANCE.md) |
+| **WP-01** | Whitepaper | One Governed Shared Memory: Every Agent Sees Every Peer With Authority Firewall & Re-Execution | [`papers/WP-01-ONE-GOVERNED-SHARED-MEMORY.md`](./papers/WP-01-ONE-GOVERNED-SHARED-MEMORY.md) |
+| **WP-02** | Whitepaper | Multi-Hour Bounded Swarm Missions, Human Autonomy Leases & Zero-Lag Scoped Kill-Switch | [`papers/WP-02-LONG-HORIZON-MISSIONS-KILL-SWITCH.md`](./papers/WP-02-LONG-HORIZON-MISSIONS-KILL-SWITCH.md) |
+| **WP-03** | Whitepaper | The Seven-Moat Byzantine Trust Fabric & Dual-Channel Execution Governance | [`papers/WP-03-SEVEN-MOAT-BYZANTINE-TRUST-FABRIC.md`](./papers/WP-03-SEVEN-MOAT-BYZANTINE-TRUST-FABRIC.md) |
+| **WP-04** | Whitepaper | Verifiable Evaluation Registries, Behavioral-Closure Novelty & Tombstone CRDT Merge | [`papers/WP-04-VERIFIABLE-EVALUATION-ANTI-RESURRECTION.md`](./papers/WP-04-VERIFIABLE-EVALUATION-ANTI-RESURRECTION.md) |
+| **WP-05** | Whitepaper | Execution Integrity: Untrusted-Context Typing, Team-Pair Leases & 5-Layer Oracle Stack | [`papers/WP-05-EXECUTION-INTEGRITY-ORACLE-STACK.md`](./papers/WP-05-EXECUTION-INTEGRITY-ORACLE-STACK.md) |
+| **WP-06** | Whitepaper | Open Verifiable Evidence, Multi-Family Protocol Patents (UNFILED) & Trade-Secret Split | [`papers/WP-06-OPEN-EVIDENCE-IP-AND-TRADE-SECRET-STRATEGY.md`](./papers/WP-06-OPEN-EVIDENCE-IP-AND-TRADE-SECRET-STRATEGY.md) |
+<!-- CAIN42-PAPERS-LIBRARY:END -->
+
 <div align="center">
 
 # CAIN-42
