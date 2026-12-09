@@ -37,3 +37,18 @@ Product and fabric claims (verified for this release by re-running the shipped v
 | 9,240 receipts, 120/120 parity, 0 effects after KILL | `cain-42-governed-organism/evidence/e110-governed-organism-2026-11-19` |
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.** These are signed records produced by the same team. No external reviewer has attested to them yet.
+
+## SOP studies (2026-12-09): does the improver improve?
+
+Evidence: https://github.com/cainstudio/cain-42-rsi-evidence/tree/main/bundles (sop1..sop5) · page https://clawx.click/sop.html
+
+| Study | Seal | Verdict | Measured | Verifier |
+|---|---|---|---|---|
+| SOP-1 | OMEGA-000002132 | NOT_SUPPORTED | Shared structure: 1.000 vs best fixed 0.820 (+0.180); compounding and 2x-compute tests failed at the 1.0 ceiling | 29/29, tamper 9/9 |
+| SOP-2 | OMEGA-000002133 | NOT_SUPPORTED | 72 bits: +0.238 vs best fixed, +0.200 vs 4x compute, compounding +0.157; drift +0.024 failed | 31/31, tamper 9/9 |
+| SOP-3 | OMEGA-000002134 | SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE | All 11 hypotheses; drift +0.077; vs SOP-2 learner +0.052 (thin, CI low 0.048); fix designed by the researcher | 33/33, tamper 9/9 |
+| SOP-4 | OMEGA-000002135 | NOT_SUPPORTED | Self-rewritten rule +0.095 vs start, +0.045 vs human rule; random search over the same rule space did better (-0.012) | 28/28, tamper 9/9 |
+| SOP-5 | OMEGA-000002136 | NOT_SUPPORTED | claude-haiku-5-5 ($1.07): first-try 0.003 -> 0.638; pass gain +0.066 < 0.10; harmed with nothing to learn (0.222 vs 0.881) | 21/21, tamper 9/9 |
+
+Not established: AGI; self-directed third-order improvement; new capabilities invented by the system (it recombined researcher-written primitives). Constructed domains; one host; no external reviewer. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.
+

@@ -172,10 +172,12 @@ The research line asks whether many agents that share one governed memory can ru
 | **A better discovery method** | Precision-targeted stopping finds 2.62/3 true improvements vs 1.06 at 44% of the cap (DG7); CTD 2.30 vs 1.71 (confirm-to-decide) | OMEGA-1029 / 1035 |
 | **Decidability of our own docket** | 80.0% of 50 matched RSI contrasts were underpowered (median MDE 16.4 points). That's why **no MDE, no seal** is now a rule (RSD-1) | OMEGA-995 |
 | **Audit of our own safety gate** | Mutation testing found the KEYSTONE fix-safety gate certified pathlib file deletes. It was fixed: 67/67 mutants killed (SIA-20M) | OMEGA-1261 |
+| **The improver improves when tasks share structure** | An improver that rewrites its own search procedure from its own record beats the strongest fixed improver, including one given 4× the compute (+0.201), and the gain compounds; SOP-3 passes all 11 preregistered tests. No gain without shared structure. The key drift fix was designed by the researcher (SOP-1..3) | OMEGA-2132 / 2133 / 2134 |
+| **Self-rewritten update rule; real model** | The system rewrote its own update rule and beat its starting rule (+0.095) and the hand-designed rule (+0.045), but not random search over the same space (SOP-4, NOT_SUPPORTED). On claude-haiku-5-5, rewriting its own notes raised first-try success 0.003 → 0.64 but hurt when there was nothing to learn (SOP-5, NOT_SUPPORTED) | OMEGA-2135 / 2136 |
 
 Every number above is mapped to its sealed bundle and verification result in [`CLAIMS.md`](CLAIMS.md); the full verification run is in [`VERIFICATION.md`](VERIFICATION.md).
 
-**Negatives are published like positives.** Collective advantage at equal total experience: parity, not a lift (E425-L). Second-order RSI plateaus (IOP-2, ORG-1, META-1). Cross-lineage transfer failed (XLT-1). The real-data transfer of a constructed gain failed (SIA-11R). Recursive compounding was not supported (KSR-34). The frontier docket (FRD-1) says plainly that no capability gain has been measured since CSP-2.
+**Negatives are published like positives.** Collective advantage at equal total experience: parity, not a lift (E425-L). Second-order RSI plateaus (IOP-2, ORG-1, META-1) except where tasks share structure (SOP-1..3); self-directed rule improvement did not beat random search (SOP-4); the real-model learner was harmed when there was nothing to learn (SOP-5). Cross-lineage transfer failed (XLT-1). The real-data transfer of a constructed gain failed (SIA-11R). Recursive compounding was not supported (KSR-34). The frontier docket (FRD-1) says plainly that no capability gain has been measured since CSP-2.
 
 ## Repositories
 
