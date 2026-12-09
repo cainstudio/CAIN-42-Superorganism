@@ -49,6 +49,7 @@ Evidence: https://github.com/cainstudio/cain-42-rsi-evidence/tree/main/bundles (
 | SOP-3 | OMEGA-000002134 | SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE | All 11 hypotheses; drift +0.077; vs SOP-2 learner +0.052 (thin, CI low 0.048); fix designed by the researcher | 33/33, tamper 9/9 |
 | SOP-4 | OMEGA-000002135 | NOT_SUPPORTED | Self-rewritten rule +0.095 vs start, +0.045 vs human rule; random search over the same rule space did better (-0.012) | 28/28, tamper 9/9 |
 | SOP-5 | OMEGA-000002136 | NOT_SUPPORTED | claude-haiku-5-5 ($1.07): first-try 0.003 -> 0.638; pass gain +0.066 < 0.10; harmed with nothing to learn (0.222 vs 0.881) | 21/21, tamper 9/9 |
+| SOP-6 | OMEGA-000002139 | SAFE_SECOND_ORDER_SUPPORTED_ON_REAL_MODEL | claude-haiku-5-5 ($1.43): researcher-designed SPARE learner, first-try 0.003 -> 0.291 (+0.288), passes 0.913 vs 0.878 (non-inferior), NULL 0.850 vs 0.869 fixed and 0.209 for SOP-5's learner, compounding +0.115; keeps less gain than SOP-5 | 23/23, tamper 9/9 |
 
 Corrected claim and clause-by-clause audit: [SOP3_CLAIM_AUDIT.md](SOP3_CLAIM_AUDIT.md). The SOP-3 memory rule is human-designed; "the improver rewrites its own search procedure" is NOT supported.
 
