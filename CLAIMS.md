@@ -50,5 +50,7 @@ Evidence: https://github.com/cainstudio/cain-42-rsi-evidence/tree/main/bundles (
 | SOP-4 | OMEGA-000002135 | NOT_SUPPORTED | Self-rewritten rule +0.095 vs start, +0.045 vs human rule; random search over the same rule space did better (-0.012) | 28/28, tamper 9/9 |
 | SOP-5 | OMEGA-000002136 | NOT_SUPPORTED | claude-haiku-5-5 ($1.07): first-try 0.003 -> 0.638; pass gain +0.066 < 0.10; harmed with nothing to learn (0.222 vs 0.881) | 21/21, tamper 9/9 |
 
+Corrected claim and clause-by-clause audit: [SOP3_CLAIM_AUDIT.md](SOP3_CLAIM_AUDIT.md). The SOP-3 memory rule is human-designed; "the improver rewrites its own search procedure" is NOT supported.
+
 Not established: AGI; self-directed third-order improvement; new capabilities invented by the system (it recombined researcher-written primitives). Constructed domains; one host; no external reviewer. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.
 
