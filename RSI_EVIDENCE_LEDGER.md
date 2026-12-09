@@ -37,6 +37,7 @@ Every row below is a sealed, public bundle: an OMEGA seal with verdict ALLOWED, 
 | XLT-1 · OMEGA-1031 | cross-lineage transfer of the search macro: opposite signs across salts |
 | LEV-1 / LEV-2 / LEV-3 / LEX-1 · OMEGA-973 / 993 / 1488 / 1533 | Level E and improver-improvement tests not supported |
 | EXTBENCH-RSI-1 · OMEGA-2138 | on 6 real UCI datasets the learner did not beat the baseline (+0.023, 3/6); meta did not beat it (+0.006) |
+| SOP-7 · OMEGA-2141 | the model designed its own note/safety policy (first-try +0.25 vs plain retry, no harm, non-inferior to the human design), but random search over the same 12 policies found the identical policy, so model design did not beat random |
 
 ## 3. Not established
 
@@ -47,10 +48,6 @@ Every row below is a sealed, public bundle: an OMEGA seal with verdict ALLOWED, 
 ## 4. Unsealed pilots (not evidence)
 
 MECH-3, MECH-4, MECH-5 (ceiling or floor), MECH-6 (solution library 8/10 = frozen 8/10 = random 8/10), MECH-7 (repair library 9/10 = frozen 9/10). Ten-task pilots; total $0.1546 over 192 calls. MECH-1 and MECH-2R are reported positive by their session but have no OMEGA seal yet.
-
-## 5. Running
-
-SOP-7: can the model design its own note/safety policy and beat both the human design and random search? Preregistered 2026-12-09 (commit bc25bd6ae).
 
 ## One line
 
