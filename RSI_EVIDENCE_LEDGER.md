@@ -38,6 +38,7 @@ Every row below is a sealed, public bundle: an OMEGA seal with verdict ALLOWED, 
 | LEV-1 / LEV-2 / LEV-3 / LEX-1 · OMEGA-973 / 993 / 1488 / 1533 | Level E and improver-improvement tests not supported |
 | EXTBENCH-RSI-1 · OMEGA-2138 | on 6 real UCI datasets the learner did not beat the baseline (+0.023, 3/6); meta did not beat it (+0.006) |
 | SOP-7 · OMEGA-2141 | the model designed its own note/safety policy (first-try +0.25 vs plain retry, no harm, non-inferior to the human design), but random search over the same 12 policies found the identical policy, so model design did not beat random |
+| RGN-1 · OMEGA-2174 | guided L2 (diagnosis + failure memory) = random single edits = random search at equal trials; trained L2 not a better editor on held-out families; first-order edit gain +0.043/+0.051 only |
 
 ## 3. Not established
 
