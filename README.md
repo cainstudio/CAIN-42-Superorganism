@@ -40,7 +40,7 @@ FIRME AI CORPORATION classified its own studies. Rechecking 771 sealed bundles: 
 <!-- EXTBENCH-RSI1-CONSOLIDATED-HUB:BEGIN -->
 ## Consolidated Flagship Navigation & External Benchmarks (2026-12-09)
 
-> **FIRME AI CORPORATION** · **CAIN-42 AGI–RSI superorganism** · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent External Reproductions: `0` confirmed, `1` reported (KSR-81R; signed report pending).**
+> **FIRME AI CORPORATION** · **CAIN-42 AGI–RSI superorganism** · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: signed reproduction of KSR-81R by Darla Brown.**
 
 - **4 Canonical GitHub Hubs:** [`CAIN-42-Superorganism`](https://github.com/cainstudio/CAIN-42-Superorganism) (Architecture) · [`cain-42-rsi-lab`](https://github.com/cainstudio/cain-42-rsi-lab) (Benchmarks & Data) · [`cain-43-independent-reproduction`](https://github.com/cainstudio/cain-43-independent-reproduction) (1-Command Verification) · [`cain42-rsi-papers`](https://github.com/cainstudio/cain42-rsi-papers) (Preprints & Negatives)
 - **Live Public Surfaces:** [cainstudio.online](https://cainstudio.online/) · [clawx.click/evidence/](https://clawx.click/evidence/) (ClawX Evidence Registry, 1,210+ bundles) · [mcpgate.online](https://mcpgate.online/) (Default-Deny MCP Boundary)
@@ -350,7 +350,7 @@ The scoped claim is published with its falsifiers, not only its wins:
 - **[Claim dossiers](https://github.com/cainstudio/cain-42-claim-governed-memory)** — each headline claim with its supporting and contradicting bundles.
 - **[Reviewer questions](https://github.com/cainstudio/cain-42-rsi-reviewer-questions)** — 24 questions we would ask someone else, answered from the record.
 
-**Scope:** superorganism capability is *not* supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error at matched label cost. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL. External attestations: 0.
+**Scope:** superorganism capability is *not* supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error at matched label cost. AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL. External verification of this repository: open.
 
 ## What is public, and what is not
 
@@ -362,8 +362,11 @@ The scoped claim is published with its falsifiers, not only its wins:
 - **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.** The intelligence results are early and bounded, mostly on constructed microcosms and some real benchmarks (e.g. CLADDER).
 - "Superorganism" refers to *governed collective correctness under Byzantine error*, conditional on independent members and an independent audit quorum. It does not mean general research superiority.
 - Validators are vendor-operated in one administrative domain. PBFT safety incidents (2026-11-15, 2026-11-23) were found by our own soaks, disclosed and fixed.
-- No third-party audit, no SOC 2, no certification, **0 external attestations** so far. Evidence keys are self-generated (integrity, not identity).
+- No third-party audit, no SOC 2, no certification, external verification of this repository: open. Evidence keys are self-generated (integrity, not identity).
 
 ---
 
 *© 2026 FIRME AI CORPORATION. Evidence is published for verification. The CAIN-42 implementation is proprietary.*
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
