@@ -1,3 +1,5 @@
+> **Older page, kept as history (note added 17 December 2026).** Start with the [CAIN-42 overview](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW) and the [current architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md). The headline below says that gains compound. Later tests with fair rivals [did not show lasting compounding](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md#v12-p2).
+
 <!-- CAIN42-HEADLINE-SOP-2026-12-09:BEGIN -->
 > *"When tasks share hidden structure, CAIN-42's improver rewrites its own search procedure and beats the strongest fixed method — including one with 4× the compute — and the gain compounds. Sealed, preregistered, failures included."*
 
