@@ -316,7 +316,7 @@ Every number above is mapped to its sealed bundle and verification result in [`C
 | [`cain-42-omega-seal-and-pbft-anchoring`](https://github.com/cainstudio/cain-42-omega-seal-and-pbft-anchoring) | Seals, PBFT anchoring, revocation lifts, assurance |
 | [`cain-42-early-rsi-e129-e300`](https://github.com/cainstudio/cain-42-early-rsi-e129-e300) | The early RSI programme |
 | [`cain-42-frontier-research-lines`](https://github.com/cainstudio/cain-42-frontier-research-lines) | Transfer, real benchmarks, Level-E, lineage exchange |
-| [`cain-42-rsi-evidence`](https://github.com/cainstudio/cain-42-rsi-evidence) · [`cain-42-trust-fabric-evidence`](https://github.com/cainstudio/cain-42-trust-fabric-evidence) | Complete archives: all 698 sealed bundles |
+| [`cain-42-rsi-evidence`](https://github.com/cainstudio/cain-42-rsi-evidence) · [`cain-42-trust-fabric-evidence`](https://github.com/cainstudio/cain-42-trust-fabric-evidence) | Archives of 698 sealed bundles. **Since at least 24 December 2026 only the second is public** (259 bundles) |
 
 **Infrastructure**: [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits) (OMEGA seal index + reviewer kits) · [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) · [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space)
 
@@ -356,18 +356,18 @@ These hit the **production** services from the outside. No account, no key, stan
 ```bash
 git clone https://github.com/cainstudio/CAIN-42-Superorganism && cd CAIN-42-Superorganism
 pip install cryptography
-./audit_cain42.sh                          # 60-second audit of all 698 sealed bundles
+./audit_cain42.sh                          # audit of the public bundles (259 of 698); ends INCOMPLETE
 CAIN_AUDIT_SEED=my-own-seed ./audit_cain42.sh   # YOU pick which slow verifiers get re-run
 ./audit_cain42.sh --full                   # re-run every verifier (~16 min on 8 cores)
 ```
 
 In 60 seconds the audit does four things:
-1. **Integrity.** It re-hashes every file in all 698 sealed bundles against its signed manifest.
+1. **Integrity.** It re-hashes every file in the sealed bundles that are public against its signed manifest.
 2. **Binding.** It checks every bundle's Merkle root against its OMEGA seal.
 3. **Re-computation.** It re-runs every bundle verifier that takes under 3 seconds, each in a clean temporary copy. These verifiers recompute each study's numbers from its raw rows.
 4. **Unpredictable sampling.** With the remaining time it re-runs a random sample of the slower verifiers, chosen by **your** seed. We can't know in advance which ones you'll check; anyone can replay your exact sample with the same seed.
 
-The run ends with one line: `RESULT: no unexplained failure in 698 sealed bundles` (exit code 0), or the name of each unexpected failure.
+The run lists every failed bundle and ends with one `RESULT` line. Exit code 0: everything was checked and passed. 1: failures. 3: INCOMPLETE, a repository could not be downloaded. **Today it ends with 3 and lists 2 failures with a published reason.**
 
 **Measured on an 8-core host, 2026-12-03:**
 

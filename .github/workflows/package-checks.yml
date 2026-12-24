@@ -17,5 +17,7 @@ jobs:
           python-version: "3.12"
       - name: Packaging verifier
         run: python verify_packaging.py
+      - name: Published hashes
+        run: sha256sum --strict -c SHA256SUMS
       - name: Unit tests
         run: python -m unittest discover -s tests -v

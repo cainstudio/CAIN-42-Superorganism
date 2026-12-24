@@ -2,6 +2,13 @@
 
 Host: 8 cores, Python 3.14.4, `pip install cryptography`. Every bundle verifier ran in a **temporary clean copy** with `python3 -I`; the repositories were never modified. Runner: `verify_all.py` (in every evidence repo).
 
+## Update, 24 December 2026
+
+- `cain-42-rsi-evidence` is **not public now**. Its bundles, most of the 698 below, cannot be checked by an outsider. `audit_cain42.sh` reports the result as INCOMPLETE (exit code 3).
+- `cain-42-trust-fabric-evidence` is public: 259 bundles. In quick mode 215 pass, 41 are partial (slow verifiers not run), 1 is blocked and **2 fail**. Both failures have a published reason (`gtx-governed-transfer`, `real-precision-repair`).
+- `SHA256SUMS` listed an old hash for `README.md` since commit `fb99ce5`. It is refreshed, and the workflow now checks it.
+- **Census Merkle root** (`evidence/rsi-census-2026-12-11`): each leaf is `sha256("<file name>:<file sha256>")`, sorted by file name. Other constructions give another root. The census verifier passes 16 of 16.
+
 ## Full audit (every bundle's own verifier)
 
 - Sealed bundles: **698**
