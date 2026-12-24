@@ -351,12 +351,12 @@ These hit the **production** services from the outside. No account, no key, stan
 | [cain-42-falsework-live-eval](https://github.com/cainstudio/cain-42-falsework-live-eval) | Live FALSEWORK on 26 labelled code samples | **9/13** fake checks caught, **0/13** honest flagged; **4 misses published** |
 | [cain-42-agentic-75-live-sweep](https://github.com/cainstudio/cain-42-agentic-75-live-sweep) | All 75 live Agentic-75 engines, each on a pass case and a refusal case | **259/259** verdicts match the published cases; 75/75 engines tested both ways |
 
-## Audit every claim yourself in 60 seconds
+## Audit the public bundles yourself in 60 seconds
 
 ```bash
 git clone https://github.com/cainstudio/CAIN-42-Superorganism && cd CAIN-42-Superorganism
 pip install cryptography
-./audit_cain42.sh                          # audit of the public bundles (259 of 698); ends INCOMPLETE
+./audit_cain42.sh                          # audit of the 259 public bundles
 CAIN_AUDIT_SEED=my-own-seed ./audit_cain42.sh   # YOU pick which slow verifiers get re-run
 ./audit_cain42.sh --full                   # re-run every verifier (~16 min on 8 cores)
 ```
@@ -367,9 +367,11 @@ In 60 seconds the audit does four things:
 3. **Re-computation.** It re-runs every bundle verifier that takes under 3 seconds, each in a clean temporary copy. These verifiers recompute each study's numbers from its raw rows.
 4. **Unpredictable sampling.** With the remaining time it re-runs a random sample of the slower verifiers, chosen by **your** seed. We can't know in advance which ones you'll check; anyone can replay your exact sample with the same seed.
 
-The run lists every failed bundle and ends with one `RESULT` line. Exit code 0: everything was checked and passed. 1: failures. 3: INCOMPLETE, a repository could not be downloaded. **Today it ends with 3 and lists 2 failures with a published reason.**
+The run lists every failed bundle and ends with one `RESULT` line. Exit code 0: everything was checked and passed. 1: failures. 3: the public archive could not be downloaded. **Today it ends with 1 and lists 2 failures with a published reason.**
 
-**Measured on an 8-core host, 2026-12-03:**
+**Scope.** 439 of the 698 bundles are withheld by the owner. An outsider cannot check them, so nothing is claimed for them.
+
+**CAIN's own run of all 698 bundles, 8-core host, 2026-12-03. Outsiders can repeat it only for the 259 public ones:**
 
 | | 60-second audit | Full audit (`--full`) |
 |---|---|---|
