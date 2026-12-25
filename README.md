@@ -83,7 +83,7 @@ FIRME AI CORPORATION classified its own studies. Rechecking 771 sealed bundles: 
 **KSR-81R re-run: REPRODUCED (reviewer-reported).** 40/40 seeds and 14/14 primary claims on a separate device, and the supplied log matches our record for all 40 seeds. The signed report is pending, so independence is not confirmed. It covers one experiment, not all of CAIN-42. [Details](https://clawx.click/ksr81r-rerun.html)
 
 <!-- KSR81R-CORRECTION-2026-12-15:BEGIN -->
-> **Correction, 15 December 2026: KSR-81R shows no second-order gain at equal compute.** Its compute-matched and larger-budget controls (P7, P8) and its compounding contrast (P13) used arms that reset their library every generation. With the library kept (KSR-143R, 40 fresh seeds, 1.001x compute), the recursive arm led by **+0.0433** (95% interval +0.0208 to +0.0659), below the study's 0.05 bar. The original files and numbers are unchanged. [Details](https://github.com/cainstudio/cain42-agi-rsi-superorganism-evidence-2026-12-14/blob/main/corrections-2026-12-15/README.md#3-ksr-81r)
+> **Correction, 15 December 2026: KSR-81R shows no second-order gain at equal compute.** Its compute-matched and larger-budget controls (P7, P8) and its compounding contrast (P13) used arms that reset their library every generation. With the library kept (KSR-143R, 40 fresh seeds, 1.001x compute), the recursive arm led by **+0.0433** (95% interval +0.0208 to +0.0659), below the study's 0.05 bar. The original files and numbers are unchanged. The detailed record has not been public since 25 December 2026.
 <!-- KSR81R-CORRECTION-2026-12-15:END -->
 <!-- CAIN-RSI-CENSUS:END -->
 
@@ -92,7 +92,7 @@ FIRME AI CORPORATION classified its own studies. Rechecking 771 sealed bundles: 
 
 > **FIRME AI CORPORATION** · **CAIN-42 AGI–RSI superorganism** · **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · External verification of this repository: signed reproduction of KSR-81R by Darla Brown.**
 
-- **4 Canonical GitHub Hubs:** [`CAIN-42-Superorganism`](https://github.com/cainstudio/CAIN-42-Superorganism) (Architecture) · [`cain-42-rsi-lab`](https://github.com/cainstudio/cain-42-rsi-lab) (Benchmarks & Data) · [`cain-43-independent-reproduction`](https://github.com/cainstudio/cain-43-independent-reproduction) (1-Command Verification) · [`cain42-rsi-papers`](https://github.com/cainstudio/cain42-rsi-papers) (Preprints & Negatives)
+- **3 Canonical GitHub Hubs:** [`CAIN-42-Superorganism`](https://github.com/cainstudio/CAIN-42-Superorganism) (Architecture) · [`cain-42-rsi-lab`](https://github.com/cainstudio/cain-42-rsi-lab) (Benchmarks & Data) · [`cain42-rsi-papers`](https://github.com/cainstudio/cain42-rsi-papers) (Preprints & Negatives)
 - **Live Public Surfaces:** [cainstudio.online](https://cainstudio.online/) · [clawx.click/evidence/](https://clawx.click/evidence/) (ClawX Evidence Registry, 1,210+ bundles) · [mcpgate.online](https://mcpgate.online/) (Default-Deny MCP Boundary)
 - **Newest External Third-Party Benchmark (`EXTBENCH-RSI-1` · `OMEGA-000002138 ALLOWED`):** 6 canonical UCI/StatLib datasets × 3 seeds × 4 arms (`H2` L1 vs Random **SUPPORTED** `+0.006209` 4/6; `H4` MCPGate **PASS** `864` evals + `71` promotions gated, `7/7` probes blocked; `H1` **NOT_SUPPORTED** 3/6; `H3` L2 Meta **META_NOT_SUPPORTED** 2/6). [Bundle](https://clawx.click/evidence/extbench-rsi-1-canonical-ml-2026-12-09/) · [Lab Directory](https://github.com/cainstudio/cain-42-rsi-lab/tree/main/experiments/extbench_rsi1)
 <!-- EXTBENCH-RSI1-CONSOLIDATED-HUB:END -->
