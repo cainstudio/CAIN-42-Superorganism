@@ -1,4 +1,4 @@
-> **Older page, kept as history (note added 17 December 2026).** Start with the [CAIN-42 overview](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW) and the [current architecture](https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/blob/main/ARCHITECTURE.md). The headline below says that gains compound. Later tests with fair rivals [did not show lasting compounding](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md#v12-p2).
+> **Older page, kept as history (note added 17 December 2026).** Start with the CAIN-42 overview and the current architecture. The headline below says that gains compound. Later tests with fair rivals [did not show lasting compounding](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md#v12-p2).
 
 <!-- CAIN42-HEADLINE-SOP-2026-12-09:BEGIN -->
 > *"When tasks share hidden structure, CAIN-42's improver rewrites its own search procedure and beats the strongest fixed method — including one with 4× the compute — and the gain compounds. Sealed, preregistered, failures included."*
@@ -20,10 +20,10 @@ The open-core editions are publicly available through GitHub (source code + inst
 
 | Product | Open Core | Pro / Team (Proposed) | Enterprise (Proposed) | Repository |
 |---|---:|---:|---:|---|
-| Action Gate Core (A75-024) | Free | $49/mo | $499/mo + SSO/audit exports | [cain42-action-gate-core](https://github.com/cainstudio/cain42-action-gate-core) |
-| Containment Core (A75-019/020/062) | Free | $49/mo | $499/mo | [cain42-containment-core](https://github.com/cainstudio/cain42-containment-core) |
-| CredScope Core (A75-021) | Free | $39/mo | $399/mo | [cain42-credscope-core](https://github.com/cainstudio/cain42-credscope-core) |
-| Context Guard Core (A75-014/015/016) | Free | $49/mo | $499/mo | [cain42-context-guard-core](https://github.com/cainstudio/cain42-context-guard-core) |
+| Action Gate Core (A75-024) | Free | $49/mo | $499/mo + SSO/audit exports | cain42-action-gate-core |
+| Containment Core (A75-019/020/062) | Free | $49/mo | $499/mo | cain42-containment-core |
+| CredScope Core (A75-021) | Free | $39/mo | $399/mo | cain42-credscope-core |
+| Context Guard Core (A75-014/015/016) | Free | $49/mo | $499/mo | cain42-context-guard-core |
 | ToolDef Review Core (A75-049) | Free | $39/mo | $399/mo | [cain42-tooldef-review-core](https://github.com/cainstudio/cain42-tooldef-review-core) |
 | Agent Lease Core (A75-027/071) | Free | $39/mo | $399/mo | Repository publication pending |
 | Chat Approval Core (A75-063) | Free | $49/mo | $499/mo | Repository publication pending |
@@ -292,33 +292,33 @@ Every number above is mapped to its sealed bundle and verification result in [`C
 | [`cain-42-keystone`](https://github.com/cainstudio/cain-42-keystone) | A fix is `VERIFIED_FIX` only when an independent test fails before and passes after; record PBFT-notarized (cain-mr-02 seq 1526491, 3/4). Hidden-test repair 0.90 vs 0.25 (KSR-1) |
 | [`cain-42-proofloop`](https://github.com/cainstudio/cain-42-proofloop) | Detect → fix → guard → prove → sign → anchor. Blind eval on 17 real-repo findings: 8 real bugs, precision 0.529, recall 1.0 |
 | [`cain-42-falsework`](https://github.com/cainstudio/cain-42-falsework) | The deterministic fabrication detector; precision on 240 real files, 0/9 → repaired to 1.0 |
-| [`cain-42-mcpgate`](https://github.com/cainstudio/cain-42-mcpgate) | Default-deny tool-call gate: 5 authorized calls ran, 12 attacks blocked with signed denials on a live 4-region PBFT cluster |
+| `cain-42-mcpgate` | Default-deny tool-call gate: 5 authorized calls ran, 12 attacks blocked with signed denials on a live 4-region PBFT cluster |
 | [`cain-42-omega-seal`](https://github.com/cainstudio/cain-42-omega-seal) | Numbered single-use decision receipts; 20/20 live seals verify, forged YES rejected |
 | [`cain-42-agentic-75`](https://github.com/cainstudio/cain-42-agentic-75) | 75 governed agentic-AI products, selftest 75/75 |
 | [`cain-42-real-workloads`](https://github.com/cainstudio/cain-42-real-workloads) | 8,000 real requests through single-use permits; 4 agents + one memory 0/48 → 48/48 on real code |
-| [`cain-42-pbft-cluster`](https://github.com/cainstudio/cain-42-pbft-cluster) | The Byzantine fabric itself: 29/29 checks over 264 quorum certificates (re-run), an equivocating primary caught and contained, a 72-hour soak with 386 injected faults and 0 divergences, and the failed soaks and safety incidents, disclosed |
+| `cain-42-pbft-cluster` | The Byzantine fabric itself: 29/29 checks over 264 quorum certificates (re-run), an equivocating primary caught and contained, a 72-hour soak with 386 injected faults and 0 divergences, and the failed soaks and safety incidents, disclosed |
 | [`cain-42-governed-organism`](https://github.com/cainstudio/cain-42-governed-organism) | An organism whose every action carries a signed receipt: 9,240 receipts, 120/120 parity, 0 effects after KILL; verified transfer in 4/5 pathways |
 | [`cain-42-vagi-agents`](https://github.com/cainstudio/cain-42-vagi-agents) | 12 governed industry decision desks; 35/35 signed decisions verify offline (re-run) |
 | [`cain-42-proof-carrying-agency`](https://github.com/cainstudio/cain-42-proof-carrying-agency) | Signed GovernanceProofEnvelopes that also say what was NOT controlled |
 | [`cain-42-formal-assurance`](https://github.com/cainstudio/cain-42-formal-assurance) | Invariants, conformance, governance proofs |
-| [`cain-42-swarm-workforce`](https://github.com/cainstudio/cain-42-swarm-workforce) | Governed swarm and workforce fabric |
+| `cain-42-swarm-workforce` | Governed swarm and workforce fabric |
 | [`cain-42-nullius-verifiers`](https://github.com/cainstudio/cain-42-nullius-verifiers) | Standalone verifiers: take nobody's word |
 
 **AGI–RSI evidence** (themed; every bundle OMEGA-sealed)
 
 | Repo | Line |
 |---|---|
-| [`cain-42-ksr-governed-memory-rsi`](https://github.com/cainstudio/cain-42-ksr-governed-memory-rsi) | RSI over one governed memory across missions (KSR) |
-| [`cain-42-superorganism-quorum-laws`](https://github.com/cainstudio/cain-42-superorganism-quorum-laws) | Quorum n > 2m, independence at every layer, colony laws |
+| `cain-42-ksr-governed-memory-rsi` | RSI over one governed memory across missions (KSR) |
+| `cain-42-superorganism-quorum-laws` | Quorum n > 2m, independence at every layer, colony laws |
 | [`cain-42-sia-discovery-science`](https://github.com/cainstudio/cain-42-sia-discovery-science) | How a colony discovers real improvements (SIA, DG7, CTD, CSP, RSD) |
 | [`cain-42-inheritance-organisms`](https://github.com/cainstudio/cain-42-inheritance-organisms) | Inheritance, meta-research, lineage organisms |
 | [`cain-42-governed-shared-memory`](https://github.com/cainstudio/cain-42-governed-shared-memory) | One governed shared memory |
-| [`cain-42-omega-seal-and-pbft-anchoring`](https://github.com/cainstudio/cain-42-omega-seal-and-pbft-anchoring) | Seals, PBFT anchoring, revocation lifts, assurance |
+| `cain-42-omega-seal-and-pbft-anchoring` | Seals, PBFT anchoring, revocation lifts, assurance |
 | [`cain-42-early-rsi-e129-e300`](https://github.com/cainstudio/cain-42-early-rsi-e129-e300) | The early RSI programme |
 | [`cain-42-frontier-research-lines`](https://github.com/cainstudio/cain-42-frontier-research-lines) | Transfer, real benchmarks, Level-E, lineage exchange |
 | [`cain-42-rsi-evidence`](https://github.com/cainstudio/cain-42-rsi-evidence) · [`cain-42-trust-fabric-evidence`](https://github.com/cainstudio/cain-42-trust-fabric-evidence) | Archives of 698 sealed bundles. **Since at least 24 December 2026 only the second is public** (259 bundles) |
 
-**Infrastructure**: [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits) (OMEGA seal index + reviewer kits) · [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) · [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space)
+**Infrastructure**: `cain-42-verifier-kits` (OMEGA seal index + reviewer kits) · [`cain-42-websites`](https://github.com/cainstudio/cain-42-websites) · [`cain-42-huggingface-space`](https://github.com/cainstudio/cain-42-huggingface-space)
 
 
 ## Gates running live on the San Jose node — tested 2026-12-04
@@ -390,14 +390,14 @@ The five quick-mode failures, stated in the run output itself:
 
 The full audit adds one more: FRJ, which had two files added after sealing (31/32). We publish these instead of hiding them. A sealed record that silently changed would be worse than one that visibly fails.
 
-Every bundle also ships its own standalone verifier (`python3 -I verify_*_offline.py .`). The seals are in [`cain-42-verifier-kits`](https://github.com/cainstudio/cain-42-verifier-kits), and external reviewers are invited through the [review call](https://cainstudio.online/review-rsi.html).
+Every bundle also ships its own standalone verifier (`python3 -I verify_*_offline.py .`). The seals are in `cain-42-verifier-kits`, and external reviewers are invited through the [review call](https://cainstudio.online/review-rsi.html).
 
 ## Superorganism evidence (255 sealed bundles)
 
 The scoped claim is published with its falsifiers, not only its wins:
 
-- **[SUPERORGANISM.md](https://github.com/cainstudio/cain-42-superorganism-quorum-laws/blob/main/SUPERORGANISM.md)** — the seven conditions (C1–C7), the falsifier for each, and the negatives kept beside them (E155, E366, E368-A, E371-A, E372-U, E379-M, E389).
-- **[255 sealed superorganism / quorum bundles](https://github.com/cainstudio/cain-42-superorganism-quorum-laws)** — quorum laws, Byzantine collectives, independence at every layer, governed memory, and the KSR line.
+- **SUPERORGANISM.md** — the seven conditions (C1–C7), the falsifier for each, and the negatives kept beside them (E155, E366, E368-A, E371-A, E372-U, E379-M, E389).
+- **255 sealed superorganism / quorum bundles** — quorum laws, Byzantine collectives, independence at every layer, governed memory, and the KSR line.
 - **[The full RSI atlas — 688 sealed bundles](https://github.com/cainstudio/cain-42-rsi-evidence)** — every OMEGA-ALLOWED RSI bundle, positives and negatives alike.
 - **[Claim dossiers](https://github.com/cainstudio/cain-42-claim-governed-memory)** — each headline claim with its supporting and contradicting bundles.
 - **[Reviewer questions](https://github.com/cainstudio/cain-42-rsi-reviewer-questions)** — 24 questions we would ask someone else, answered from the record.
