@@ -1,3 +1,16 @@
+## Current technical status — January 1, 2027
+
+CAIN-42 is an AGI research and development platform by FIRME AI CORPORATION.
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · Sustained second-order RSI: NOT ESTABLISHED.**
+
+This is an archive of earlier designs and internal studies. Older compounding, audit or product statements below are historical, not current capability claims. Use the dated evidence record for present status.
+
+Grokbot's owner-commissioned Scan 23 passed 7/7 on December 30, 2026, on the public-evidence scope only. It is not a security or release certification or scientific replication. Private engines were not tested. Class E independent scientific replication remains open; the signed external KSR-81R frozen-engine rerun is Class D.
+
+Directive 004 reached **Level 3 witness-observed completion** for one harmless MCPGate operation using scoped permits, authenticated witness communication, signed receipts and offline verification. The witness and evaluator shared one administrator. Directive 005 added local checkpoint, trust revision, revocation and replay checks. Neither established independent administration, cross-host trust, Level 4, or a customer production deployment. Compromised-executor and out-of-band execution risks remain unresolved.
+
+[Dated evidence, benchmark conditions, limitations and reproduction commands](https://github.com/cainstudio/cain-42-public-evidence/blob/488458870c2714f6744527b417150028716df292/evidence/2027-01-01-research-and-engineering.md).
+
 > **Older page, kept as history (note added 17 December 2026).** Start with the CAIN-42 overview and the current architecture. The headline below says that gains compound. Later tests with fair rivals [did not show lasting compounding](https://github.com/cainstudio/cainstudio/blob/main/CLAIMS.md#v12-p2).
 
 <!-- CAIN42-HEADLINE-SOP-2026-12-09:BEGIN -->
